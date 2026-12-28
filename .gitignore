@@ -1,0 +1,10 @@
+.DS_Store
+
+# Secrets and machine-specific settings: this repo is public
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.credentials.json
+settings.local.json

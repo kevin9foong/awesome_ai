@@ -1,0 +1,7 @@
+{
+  "name": "worktree-cleanup",
+  "version": "0.1.0",
+  "description": "Removes git worktrees once their pull request has merged, and tells agents to clean up after themselves.",
+  "author": { "name": "kevin9foong" },
+  "repository": "https://github.com/kevin9foong/awesome_ai"
+}

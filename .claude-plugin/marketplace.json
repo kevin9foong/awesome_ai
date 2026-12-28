@@ -1,0 +1,12 @@
+{
+  "name": "awesome-ai",
+  "description": "Useful agent settings, prompts and plugins",
+  "owner": { "name": "kevin9foong" },
+  "plugins": [
+    {
+      "name": "worktree-cleanup",
+      "source": "./plugins/worktree-cleanup",
+      "description": "Removes git worktrees once their pull request has merged, and tells agents to clean up after themselves."
+    }
+  ]
+}
